@@ -1,4 +1,3 @@
-#Game.py
 `import random`
 
 `state = 0`
@@ -58,17 +57,17 @@
     `setStage[number].levelPrints()`
 
 
-    `if (state = 0):`
+    `if (state == 0):`
         `print("you are looking for someone that has been missing for over a few weeks you got a call and decided that maybe some possible leads can be found in the place of the inicident.")`
-       `print("you find out where the shelter is and decide to head there first.")`
-       `command = input("where do you want to go?")`
-       `if (command == "shelter")`
-       `state = 1`
-   `else :`
-    `print ("I should go to the shelter first")`
-    `state = 0`
+        `print("you find out where the shelter is and decide to head there first.")`
+        `command = input("where do you want to go?")`
+            `if (command == "shelter")`
+            `state = 1`
+            `else :`
+                `print ("I should go to the shelter first")`
+                `state = 0`
 
-    `if (state = 1):     `
+    `if (state == 1):     `
         `print("You come to a house that has been used sort of as a shelter for  abandonded and homeless children")`
         `print ("you figure this would be a good first stop to find out more information as to her whereabouts")`
 
@@ -79,22 +78,24 @@
                 `print("You find a crumbled note in the trash.")`
                 `print(" It says ' if you're reading this, I'm already gone. dont look for me, \n J' ")`
             `elif (subCommand == "return")`
-            `print("You return to the entrance")`
-            `command`
+                `print("You return to the entrance")`
+                `command = input("investigate, ask around, keep moving ")`
         `elif(command == "ask around"):`
-        `subCommand = input("ask owner, question the little girl in the corner, question guard by the lobby")`
-            `if (subCommand == "ask owner")`
-            `print("Y ou have a chat with the owner")`
-            `if (subCommand == "question the little girl in the corner")`
-            `if (subCommand == "question the guard")`
+            `subCommand = input("ask owner, question the little girl in the corner, question guard by the lobby")`
+                `if (subCommand == "ask owner")`
+                    `print("Y ou have a chat with the owner")`
+                `elif (subCommand == "question the little girl in the corner")`
+
+                `elif (subCommand == "question the guard")`
 
 
 
         `elif(command == "keep moving")`
-
+        `state = 2`
         `# beginning of game`
     `# the story goes that you are looking for a child said t be missing for a few weeks`
     `#`
     `#you find a letter she wrote to parents saying she is planning on leaving town in the next few days and tht she has found someone that promised her a normal life, a man named Hue.`
     `# second lvl`
-    `# you come across a tractor truck headed toward the outskirts of the city you have heard rumors that these trucks are used to trasport children outside the city where they are used as labor workers` by Hue
+    `# you come across a tractor truck headed toward the outskirts of the city you have heard rumors that these trucks are used to trasport children outside the city where they are used as labor works by Hue`
+
